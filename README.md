@@ -182,7 +182,6 @@ Joystick 입력을 ERP42 프로토콜 형식으로 선형 변환하여 차량 �
 - Joystick 입력과 ERP42 제어 명령 매핑
 - 차량 상태 ROS Topic Publish
 - 실차 테스트를 통한 Steering 방향 보정
-- 프로젝트 코드 분석 및 개선
 
 ---
 
